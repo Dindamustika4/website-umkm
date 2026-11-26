@@ -748,3 +748,19 @@ html {
     scroll-behavior: auto;
   }
 }
+.catalog-status {
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.catalog-status.loading {
+  color: var(--color-muted);
+}
+
+.catalog-status.success {
+  color: #166534;
+}
+
+.catalog-status.error {
+  color: #b91c1c;
+}

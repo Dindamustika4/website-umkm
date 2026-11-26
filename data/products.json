@@ -1,0 +1,47 @@
+[
+  {
+    "id": "paket-pelajar",
+    "name": "Paket Pelajar",
+    "categories": ["Paket Pelajar"],
+    "price": 26000,
+    "stock": 15,
+    "featured": false,
+    "description": "Isi: Kopi Gula Aren + Roti Bakar Cokelat Keju dengan harga bersahabat."
+  },
+  {
+    "id": "kopi-gula-aren",
+    "name": "Kopi Gula Aren",
+    "categories": ["Minuman", "Menu Satuan"],
+    "price": 16000,
+    "stock": 20,
+    "featured": true,
+    "description": "Kopi lokal dengan manis gula aren, teman belajar dan bekerja."
+  },
+  {
+    "id": "roti-bakar-cokelat-keju",
+    "name": "Roti Bakar Cokelat Keju",
+    "categories": ["Menu Satuan"],
+    "price": 10000,
+    "stock": 12,
+    "featured": true,
+    "description": "Roti bakar dengan perpaduan keju dan cokelat yang manis, gurih, dan lumer."
+  },
+  {
+    "id": "mi-bangladesh",
+    "name": "Mi Bangladesh",
+    "categories": ["Paket Nongkrong", "Menu Satuan"],
+    "price": 13000,
+    "stock": 8,
+    "featured": true,
+    "description": "Isi: mi, telur, dan kerupuk, porsi pas untuk berbagi bareng teman."
+  },
+  {
+    "id": "pizza-pepperoni",
+    "name": "Pizza Pepperoni",
+    "categories": ["Menu Satuan"],
+    "price": 7000,
+    "stock": 5,
+    "featured": false,
+    "description": "Pizza pepperoni dengan cita rasa gurih, lezat, dan bikin nagih."
+  }
+]
