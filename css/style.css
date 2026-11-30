@@ -1,3 +1,4 @@
+
 :root {
   --color-primary: #7a4a2e;
   --color-primary-strong: #4e2d1b;
@@ -574,12 +575,12 @@ button:hover {
   background: var(--color-primary-strong);
 }
 
-.hero button {
+.hero button:not(.btn) {
   color: var(--color-text);
   background: var(--color-accent);
 }
 
-.hero button:hover {
+.hero button:not(.btn):hover {
   color: var(--color-text);
   background: var(--color-accent-strong);
 }
@@ -748,6 +749,7 @@ html {
     scroll-behavior: auto;
   }
 }
+
 .catalog-status {
   color: var(--color-muted);
   font-weight: 600;
@@ -763,4 +765,14 @@ html {
 
 .catalog-status.error {
   color: #b91c1c;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary-strong);
+  --bs-btn-hover-border-color: var(--color-primary-strong);
+  --bs-btn-active-bg: var(--color-primary-strong);
+  --bs-btn-active-border-color: var(--color-primary-strong);
+  --bs-btn-focus-shadow-rgb: 122, 74, 46;
 }
